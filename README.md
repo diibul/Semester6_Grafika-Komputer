@@ -4,9 +4,9 @@
 
 | Keterangan | Detail |
 |------------|--------|
-| Nama  :Muhammad Iqbal Fadel |
-| NIM   :202310370311268 |
-| Kelas :Grafika Komputer / E |
+| Nama  | Muhammad Iqbal Fadel |
+| NIM   | 202310370311268 |
+| Kelas | Grafika Komputer / E |
 | Mata Kuliah | Grafika Komputer |
 | Semester | Genap 2025/2026 |
 
